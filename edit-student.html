@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit Student</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+
+<header class="bg-primary text-white text-center p-4">
+    <h1>Student Records Management</h1>
+</header>
+
+<nav class="navbar navbar-dark bg-dark">
+    <div class="container">
+        <a class="navbar-brand" href="view-students.html">Student Manager</a>
+        <a class="nav-link text-white" href="view-students.html">View Students</a>
+    </div>
+</nav>
+
+<main class="container my-5">
+    <div class="card shadow p-4">
+        <h2 class="text-warning text-center mb-4">Edit Student Details</h2>
+
+        <form action="view-students.html">
+            <label class="form-label">Student Name</label>
+            <input type="text" class="form-control mb-3" value="Arun">
+
+            <label class="form-label">Roll Number</label>
+            <input type="text" class="form-control mb-3" value="101">
+
+            <label class="form-label">Email</label>
+            <input type="email" class="form-control mb-3" value="arun@gmail.com">
+
+            <label class="form-label">Department</label>
+            <input type="text" class="form-control mb-3" value="CSE">
+
+            <label class="form-label">Age</label>
+            <input type="number" class="form-control mb-3" value="20">
+
+            <button type="submit" class="btn btn-warning">
+                Update Student
+            </button>
+
+            <a href="view-students.html" class="btn btn-secondary">
+                Cancel
+            </a>
+        </form>
+    </div>
+</main>
+
+<footer class="bg-dark text-white text-center p-3">
+    Student Records Management System
+</footer>
+
+</body>
+</html>
